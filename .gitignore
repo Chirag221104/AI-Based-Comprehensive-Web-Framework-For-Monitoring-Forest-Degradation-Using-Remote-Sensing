@@ -1,0 +1,84 @@
+# ==============================
+# DATA (VERY IMPORTANT - 256GB)
+# ==============================
+data/
+data/*.csv
+data/*.xlsx
+*.tif
+*.tiff
+*.h5
+*.hdf5
+*.npy
+*.npz
+
+# ==============================
+# MACHINE LEARNING MODELS
+# ==============================
+models/
+*.pkl
+*.joblib
+*.model
+
+# ==============================
+# PYTHON CACHE
+# ==============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ==============================
+# VIRTUAL ENVIRONMENTS
+# ==============================
+venv/
+.env/
+.env
+forest_env/
+backend_env/
+
+# ==============================
+# LOG FILES
+# ==============================
+*.log
+model_training.log
+
+# ==============================
+# NOTEBOOK CHECKPOINTS
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# IDE SETTINGS
+# ==============================
+.vscode/
+.idea/
+
+# ==============================
+# BUILD FILES
+# ==============================
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# ==============================
+# STREAMLIT CACHE
+# ==============================
+.streamlit/
+
+# ==============================
+# TEMP FILES
+# ==============================
+recovery_temp/
+*.tmp
+
+# ==============================
+# OS FILES
+# ==============================
+.DS_Store
+Thumbs.db
+
+app/backend_env/
+app/forest_env/
+app/venv/
+*.ipynb

@@ -1,0 +1,44 @@
+# Configuration file for Forest Monitoring Project
+
+# Data paths
+data:
+  raw_data_path: "../data/raw/Dataset1_Sundarban_Landsat8-9_C2L2"
+  processed_data_path: "../data/processed"
+  output_path: "../data/outputs"
+
+# Landsat 8 band information
+landsat8:
+  bands:
+    blue: "SR_B2"      # Band 2 (Blue)
+    green: "SR_B3"     # Band 3 (Green)
+    red: "SR_B4"       # Band 4 (Red)
+    nir: "SR_B5"       # Band 5 (Near Infrared)
+    swir1: "SR_B6"     # Band 6 (SWIR1)
+    swir2: "SR_B7"     # Band 7 (SWIR2)
+  scale_factor: 0.0000275  # Surface reflectance scale factor
+  add_offset: -0.2         # Surface reflectance add offset
+
+# NDVI parameters
+ndvi:
+  threshold_healthy: 0.3   # NDVI > 0.3 considered healthy vegetation
+  threshold_sparse: 0.1    # NDVI < 0.1 considered bare/sparse vegetation
+  
+# Change detection parameters
+change_detection:
+  ndvi_decrease_threshold: -0.2  # Significant decrease (deforestation)
+  ndvi_increase_threshold: 0.15  # Significant increase (recovery)
+  no_change_threshold: 0.05      # Minimal change
+  
+# Visualization parameters
+visualization:
+  colors:
+    deforestation: "#FF0000"  # Red
+    recovery: "#00FF00"       # Green
+    no_change: "#FFFF00"      # Yellow
+    water: "#0000FF"          # Blue
+    no_data: "#FFFFFF"        # White
+  
+# Processing parameters
+processing:
+  chunk_size: 1024          # Process in chunks to manage memory
+  num_workers: 4            # Number of parallel workers
